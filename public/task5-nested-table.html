@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task 5 - Nested Table</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="task-shell">
+      <a href="./index.html">Back</a>
+      <h1>Task 5: Nested Table with Sort & Search</h1>
+
+      <section class="card">
+        <div class="toolbar">
+          <input id="search" class="field" type="text" placeholder="Search student or course" />
+          <button data-sort="name">Sort Name</button>
+          <button data-sort="semester">Sort Semester</button>
+          <button data-sort="avg">Sort Average</button>
+          <span id="sortInfo" class="muted"></span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Expand</th>
+                <th>Student</th>
+                <th>Semester</th>
+                <th>Entry Type</th>
+                <th>Course</th>
+                <th>Score</th>
+              </tr>
+            </thead>
+            <tbody id="body"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="./scripts/task5.js"></script>
+  </body>
+</html>

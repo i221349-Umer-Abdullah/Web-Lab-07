@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task 3 - Kanban</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="task-shell">
+      <a href="./index.html">Back</a>
+      <h1>Task 3: Mini Kanban Board</h1>
+      <p class="muted">
+        New tasks are added in To-Do. Drag "Exam prep" to In Progress as required.
+      </p>
+
+      <section class="card">
+        <form id="taskForm" class="task-form">
+          <input id="taskInput" type="text" placeholder="Enter task" required />
+          <select id="priorityInput">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+          <button type="submit" class="primary">Add</button>
+        </form>
+      </section>
+
+      <section class="card board" id="board">
+        <article class="lane">
+          <h2>To-Do</h2>
+          <ul class="lane-list" data-lane="todo"></ul>
+        </article>
+        <article class="lane">
+          <h2>In Progress</h2>
+          <ul class="lane-list" data-lane="progress"></ul>
+        </article>
+        <article class="lane">
+          <h2>Done</h2>
+          <ul class="lane-list" data-lane="done"></ul>
+        </article>
+      </section>
+    </main>
+
+    <script src="./scripts/task3.js"></script>
+  </body>
+</html>

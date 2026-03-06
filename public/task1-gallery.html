@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task 1 - Gallery</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="task-shell">
+      <a href="./index.html">Back</a>
+      <h1>Task 1: Image Gallery with Filtering and Modal</h1>
+      <p class="muted">Built using dataset attributes and delegated events.</p>
+
+      <section class="card">
+        <div id="filterBar" class="filters"></div>
+        <div id="galleryRoot" class="gallery"></div>
+      </section>
+    </main>
+
+    <div id="modalOverlay" class="overlay">
+      <article class="dialog">
+        <img id="modalPhoto" src="" alt="" />
+        <div class="dialog-body">
+          <div class="dialog-top">
+            <h2 id="modalHeading"></h2>
+            <button id="modalClose">Close</button>
+          </div>
+          <p id="modalText" class="muted"></p>
+        </div>
+      </article>
+    </div>
+
+    <script src="./scripts/task1.js"></script>
+  </body>
+</html>

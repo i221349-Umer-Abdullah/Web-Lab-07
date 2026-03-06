@@ -1,0 +1,12 @@
+{
+  "name": "umer-lab-6-dom-express",
+  "version": "1.0.0",
+  "description": "Alternate Lab 6 submission with same tasks and different implementation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
